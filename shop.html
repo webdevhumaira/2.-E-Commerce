@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>SimpleStore | Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-white">
+    <nav class="navbar navbar-expand-lg bg-white sticky-top border-bottom shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html">
+                <i class="bi bi-bag-heart-fill text-primary me-2"></i>SimpleStore
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" aria-current="page" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="deals.html">Deals</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="contact.html" class="btn btn-outline-secondary rounded-circle position-relative p-2"
+                        style="width: 42px; height: 42px;">
+                        <i class="bi bi-cart3 fs-5"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger small">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1 class="display-5 fw-bold">Explore every category</h1>
+                    <p class="lead text-secondary">Browse trending collections and find the perfect fit for your style.</p>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <img src="https://placehold.co/500x380/eef2ff/3b82f6?text=Shop+All" alt="Shop categories"
+                        class="img-fluid rounded-4 shadow-sm">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <section class="mb-5">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <i class="bi bi-t-shirt display-4 text-primary"></i>
+                        <h5 class="mt-4 fw-bold">Apparel</h5>
+                        <p class="text-secondary small">Shirts, hoodies, denim and premium casual wear.</p>
+                        <a href="#" class="stretched-link text-decoration-none text-primary">Shop now</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <i class="bi bi-shoe-display display-4 text-primary"></i>
+                        <h5 class="mt-4 fw-bold">Footwear</h5>
+                        <p class="text-secondary small">Sneakers, boots and everyday comfort shoes.</p>
+                        <a href="#" class="stretched-link text-decoration-none text-primary">Shop now</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <i class="bi bi-sunglasses display-4 text-primary"></i>
+                        <h5 class="mt-4 fw-bold">Accessories</h5>
+                        <p class="text-secondary small">Watches, bags, sunglasses and essential add-ons.</p>
+                        <a href="#" class="stretched-link text-decoration-none text-primary">Shop now</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <i class="bi bi-laptop display-4 text-primary"></i>
+                        <h5 class="mt-4 fw-bold">Gear</h5>
+                        <p class="text-secondary small">Tech-friendly backpacks, travel goods and fitness essentials.</p>
+                        <a href="#" class="stretched-link text-decoration-none text-primary">Shop now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="d-flex justify-content-between align-items-end mb-4">
+                <div>
+                    <h2 class="fw-bold">Top picks for you</h2>
+                    <p class="text-secondary">Curated products with strong ratings and fast delivery.</p>
+                </div>
+                <a href="deals.html" class="btn btn-outline-primary rounded-pill">See deals</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/600x400/f8f9fa/1e293b?text=Joggers" class="card-img-top product-img"
+                            alt="Joggers">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-semibold">Everyday Joggers</h5>
+                            <p class="text-secondary small">Soft stretch fabric for daily comfort and mobility.</p>
+                            <div class="mt-auto d-flex justify-content-between align-items-center pt-3">
+                                <span class="fw-bold">$34.99</span>
+                                <button class="btn btn-primary btn-sm rounded-pill px-3"
+                                    onclick="addToCart('Everyday Joggers', 34.99)">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/600x400/dfe6e9/2d3436?text=Backpack" class="card-img-top product-img"
+                            alt="Backpack">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-semibold">City Backpack</h5>
+                            <p class="text-secondary small">Compact 15" laptop sleeve with water-resistant shell.</p>
+                            <div class="mt-auto d-flex justify-content-between align-items-center pt-3">
+                                <span class="fw-bold">$44.99</span>
+                                <button class="btn btn-primary btn-sm rounded-pill px-3"
+                                    onclick="addToCart('City Backpack', 44.99)">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/600x400/f1f3f5/343a40?text=Watch" class="card-img-top product-img"
+                            alt="Watch">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-semibold">Modern Watch</h5>
+                            <p class="text-secondary small">Sleek design with leather strap and minimalist dial.</p>
+                            <div class="mt-auto d-flex justify-content-between align-items-center pt-3">
+                                <span class="fw-bold">$69.99</span>
+                                <button class="btn btn-primary btn-sm rounded-pill px-3"
+                                    onclick="addToCart('Modern Watch', 69.99)">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-light pt-5 pb-3 border-top">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5><i class="bi bi-bag-check-fill text-primary me-2"></i>SimpleStore</h5>
+                    <p class="text-secondary small">Shop the latest essentials with simple checkout and fast delivery.</p>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="fw-bold">Quick links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html" class="text-secondary text-decoration-none">Home</a></li>
+                        <li><a href="shop.html" class="text-secondary text-decoration-none">Shop</a></li>
+                        <li><a href="deals.html" class="text-secondary text-decoration-none">Deals</a></li>
+                        <li><a href="contact.html" class="text-secondary text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h6 class="fw-bold">Subscribe for new drops</h6>
+                    <div class="input-group input-group-sm">
+                        <input type="email" class="form-control" placeholder="Your email" aria-label="Email">
+                        <button class="btn btn-dark" type="button">Subscribe</button>
+                    </div>
+                    <p class="text-secondary small mt-2">Receive updates about new arrivals and store-exclusive offers.</p>
+                </div>
+            </div>
+            <hr class="my-3">
+            <div class="row">
+                <div class="col text-center text-secondary small">All rights reserved</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

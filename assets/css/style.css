@@ -1,0 +1,67 @@
+:root {
+    --color-bg: #ffffff;
+    --color-text: #212529;
+    --color-muted: #6c757d;
+    --color-primary: #0d6efd;
+    --color-primary-soft: #e9f2ff;
+    --color-surface: #f8f9fa;
+    --color-surface-strong: #e9ecef;
+    --color-danger: #dc3545;
+    --color-success: #198754;
+    --color-border: #dee2e6;
+    --shadow: 0 1rem 2rem rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', ans-serif;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+/* minimal custom CSS: ensures product images have uniform aspect ratio */
+.product-img {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+    background-color: var(--color-surface);
+}
+
+/* tiny transition for cards to improve interaction, but everything else is Bootstrap driven */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow) !important;
+}
+
+/* custom spacing edge cases, but using Bootstrap spacing utilities as much as possible */
+.hero-gradient-bg {
+    background: linear-gradient(135deg, var(--color-primary-soft) 0%, var(--color-surface-strong) 100%);
+}
